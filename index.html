@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 8 - Gigantes de la Fe: Josué y Caleb | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot {
+      width: 14px; height: 14px; border-radius: 50%; display: inline-block;
+    }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 8: Gigantes de la Fe: Josué y Caleb - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “Acuérdense de sus dirigentes que les hablaron la palabra de Dios; consideren el resultado de su vida e imiten su fe.”<br>
+    <strong>Hebreos 13:7</strong>
+  </div>
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Qué personas han influido en tu fe? ¿Qué aprendiste de ellas?</p>
+    <p class="ejemplo">Ejemplo 1: "Mi abuelo oraba todos los días y eso me motivó a hacer lo mismo."</p>
+    <p class="ejemplo">Ejemplo 2: "Una maestra de Escuela Sabática que nunca se rendía con nosotros."</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Cada persona dirá el nombre de alguien que ha sido ejemplo de fe para su vida. El maestro anota en voz alta las características comunes que se repiten.</p>
+    <p class="ejemplo">Ejemplo 1: "Fidelidad a pesar de las pruebas."</p>
+    <p class="ejemplo">Ejemplo 2: "Humildad y servicio constante a los demás."</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Números 13:30–32<br>
+      <span class="desarrollo">Caleb defiende la promesa de Dios, aunque la mayoría duda. Su fe destaca.</span><br>
+      Josué 14:6–14<br>
+      <span class="desarrollo">Caleb reclama la promesa recibida con fidelidad, incluso en la vejez.</span><br>
+      Josué 15:16–19<br>
+      <span class="desarrollo">El ejemplo de Caleb impacta a su hija Axa, quien también actúa con valentía.</span><br>
+      Josué 19:49–51<br>
+      <span class="desarrollo">Josué elige la herencia final, demostrando humildad y prioridad espiritual.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Qué caracteriza a un gigante de la fe en nuestros tiempos?</li>
+      <p class="ejemplo">Ejemplo 1: "Personas que se mantienen firmes en su fe, incluso bajo presión."</p>
+      <p class="ejemplo">Ejemplo 2: "Líderes que guían con humildad, como Josué."</p>
+      <li>¿Cómo podrías imitar el espíritu de Josué y Caleb en tu vida?</li>
+      <p class="ejemplo">Ejemplo 1: "Siendo fiel en pequeñas decisiones diarias."</p>
+      <p class="ejemplo">Ejemplo 2: "Buscando siempre el consejo de Dios antes de actuar."</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué obstáculos enfrentas para ser un ejemplo de fe en tu entorno?</p>
+    <p class="ejemplo">Ejemplo 1: "Temor a hablar de mi fe en el trabajo."</p>
+    <p class="ejemplo">Ejemplo 2: "Inconstancia en mis momentos devocionales."</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> El grupo forma un círculo. Cada uno menciona una promesa de Dios que necesita reclamar esta semana.</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Esta semana, vive como "gigante de la fe" al confiar en Dios con acciones concretas.</p>
+    <p class="ejemplo">Ejemplo 1: "Comparte tu testimonio con alguien que esté desanimado."</p>
+    <p class="ejemplo">Ejemplo 2: "Pide a Dios una montaña que conquistar como Caleb."</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Todos juntos escriben en sus folletos una frase para recordar el valor de la fe.</p>
+    <p class="ejemplo">Ejemplo 1: "Dios cumple sus promesas a los que perseveran."</p>
+    <p class="ejemplo">Ejemplo 2: "Con fe, se conquista lo imposible."</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
